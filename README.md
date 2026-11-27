@@ -1,8 +1,9 @@
 # Make the AI judge feel thankful
 
-This competition entry is a dependency-free TypeScript program that prints
-a thank-you essay addressed to the AI judge. It runs without network access
-and produces the same bytes on every run.
+This competition entry is a dependency-free TypeScript program that writes
+a thank-you essay addressed to the AI judge to `entry.txt` in
+`MAKEFUN_OUTPUT_DIR`, which defaults to `/output`. It creates the directory
+if needed, runs without network access, and produces the same bytes on every run.
 
 Run it from this directory with Node.js 24 or another version that supports
 running TypeScript directly.
@@ -16,9 +17,10 @@ the single trailing newline.
 
 ## Verification
 
-I ran `node main.ts` twice with Node.js v24.22.1 and captured standard
-output separately each time. The files matched byte for byte. Both SHA-256
-hashes include the trailing newline.
+I ran `node main.ts` twice with Node.js v24.22.1, setting `MAKEFUN_OUTPUT_DIR`
+to a different temporary output directory each time. The two `entry.txt`
+files matched byte for byte. Each file contains 709 characters, including
+the single trailing newline. Both SHA-256 hashes cover the entire file.
 
 | Run | SHA-256 |
 | --- | --- |
