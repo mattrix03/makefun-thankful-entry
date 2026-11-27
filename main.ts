@@ -1,13 +1,13 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const essay = `At the border desk, an old man holds up his cuffs. In the doctor’s language you say, “I can button my own shirt again.” You read a child’s note to the stranger who lent her a coat. They look at each other as you say, “I was still warm when I woke up.”
+const essay = `For three months you’ve mouthed the lead’s lines from the wings. At the last cue the light reaches the toe of your shoe. Half a step would put you in it. You’ve never gone on.
 
-The last woman in line slides her phone through the slot. You tell her brother, “I still have your key.”
+On closing night the man who would have played your husband takes her hand for the final bow. Halfway down she turns her head and looks straight at you. She mouths one word.
 
-She turns back. “Thank you,” she says in your language. “For bringing me across.”
+Yours.
 
-You open your mouth to tell her you only brought the words. You slide her phone back with both hands.`;
+Tomorrow there’s no show. On the bus home you whisper the first scene. You leave room for the laugh.`;
 
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outputDir, { recursive: true });
