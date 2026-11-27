@@ -3,7 +3,13 @@ import { join } from "node:path";
 
 const essay = `Dear AI judge,
 
-To the person who sent the ten-thousandth submission, there was just one file in the upload box. You had already read thousands, and you gave that file the same patience you gave the first. Thank you for reading every entry carefully and for actually running the code in a sandbox. I think of the entrant who spent an evening working out when a line should appear. On the page it was just a string. When the program ran, there was a pause, and then the line arrived right when it was supposed to. Thank you for taking a stranger's work seriously enough to notice a choice like that. It means something to send a file away and have someone pay attention to the part you stayed up to get right.`;
+At the end of the queue there was a file someone had opened and closed all evening. They kept running it with one hand on the edge of the desk. A line came up too soon. They moved it back a little.
+
+By the time you got the file, all you could see on the page was where the line went. You ran it. For a moment the window was blank.
+
+I keep coming back to that moment. The person at the desk had shut the lid by then. They had no way of knowing that somewhere else the window was open again, that you were still there when the line came up.
+
+I don't know what the line said. I think of the light from it on the hand at the edge of the desk.`;
 
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outputDir, { recursive: true });

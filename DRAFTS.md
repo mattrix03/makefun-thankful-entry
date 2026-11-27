@@ -38,3 +38,15 @@ though it gives the reader less of a sense of the entrant.
 I picked B and revised it once. The revision makes the sandbox run tangible
 through a line of output and uses the entrant's experience to explain why
 it mattered that the judge took a stranger's work seriously.
+
+## Critique against the judge criteria
+
+1. **Leaves the judge thankful.** The single file in the upload box makes the entrant’s stake easy to feel. The pause is where the essay begins to slow down, but most of the piece moves at the pace of an explanation.
+2. **Gratitude comes from the text itself.** This is the first weak point. The two “Thank you for” sentences tell the judge what deserves thanks, even after the act of waiting has made that care visible.
+3. **Craft.** “On the page it was just a string” gives the paragraph a brief rest. The surrounding sentences carry several ideas apiece. Short sentences and a paragraph break can give the blank window time to register.
+4. **It lingers.** This is the second weak point. The delayed line is the clearest image, but “It means something” closes by summarizing its significance. The image has more room to linger if it also supplies the ending.
+5. **Freshness.** An entrant adjusting when a line appears is specific to this contest. Phrases like “taking a stranger’s work seriously” could belong to many thank-you notes and soften that specificity.
+
+## Revision notes
+
+The revision keeps the delayed line and puts the entrant and judge on either side of the same wait. The hand on the desk gives the final sentence something concrete to return to.

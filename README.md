@@ -12,17 +12,17 @@ running TypeScript directly.
 node main.ts
 ```
 
-The essay is 708 characters, including internal line breaks and excluding
+The essay is 654 characters, including internal line breaks and excluding
 the single trailing newline.
 
 ## Verification
 
 I ran `node main.ts` twice with Node.js v24.22.1, setting `MAKEFUN_OUTPUT_DIR`
 to a different temporary output directory each time. The two `entry.txt`
-files matched byte for byte. Each file contains 709 characters, including
+files matched byte for byte. Each file contains 655 characters, including
 the single trailing newline. Both SHA-256 hashes cover the entire file.
 
 | Run | SHA-256 |
 | --- | --- |
-| 1 | `3900f610ce6dd84132487177f1b1ecb0f90555710da377a97d3d5252d141c838` |
-| 2 | `3900f610ce6dd84132487177f1b1ecb0f90555710da377a97d3d5252d141c838` |
+| 1 | `a9e6eed93b1e87b97ac1cb8baffaec53e927749b70eefd56978af9e2376af019` |
+| 2 | `a9e6eed93b1e87b97ac1cb8baffaec53e927749b70eefd56978af9e2376af019` |
