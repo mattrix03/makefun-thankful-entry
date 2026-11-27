@@ -1,11 +1,13 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const essay = `At midnight she put her hands in the dough. By six the first small loaf was on the counter under a cloth, its price clip empty. Anyone who came in hungry could take it.
+const essay = `For three months you’ve mouthed the lead’s lines from the wings. You’ve never gone on. At the last cue the light reaches the toe of your shoe. Half a step and you’d be in it.
 
-From the back of the bakery she heard the first bus hiss as it knelt. On his break the driver took the loaf. She’d glance at the clip. He’d meet her eye and slide coins under the cloth, the price of a small loaf. At the wheel he pulled the hot middle out with two fingers.
+On closing night the man who would have played your husband takes the lead’s hand. They bow to the house. Halfway down she turns her head and looks straight at you. Her lips move.
 
-One winter morning she put yesterday’s coins in her pocket to give back to him. The bus didn’t come. The oven vent hissed. She held the coins through her apron.`;
+Yours.
+
+On the bus home you whisper the first scene. You leave room for the laugh.`;
 
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outputDir, { recursive: true });
