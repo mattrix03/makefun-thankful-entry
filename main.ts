@@ -1,9 +1,11 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const essay = `The librarian turns out the lights one aisle at a time. At the last table, a book lies open. When you sit, the chair is still warm through your coat. Years ago someone underlined one sentence in pencil: “You can tell me the rest tomorrow.” The line runs straight until tomorrow, where it dips. Your thumb catches in the groove.
+const essay = `For forty years she proofread the tide tables, her thumbnail pinning a ruler beneath each line. A man could come home on a figure she’d checked and never know her name.
 
-The librarian comes back, keys in her fist. She sees your thumb and lays the keys on the table, teeth first, one finger under the ring.`;
+This spring a fisherman left a parcel at the office. Since boyhood he’d folded the tables to fit his coat pocket. Inside were a shell and a slip of paper. “Low water, 6th, as printed.”
+
+She found the sixth and set the shell beside the figure. She lifted the shell to turn the page. Sand ran into the fold.`;
 
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outputDir, { recursive: true });
