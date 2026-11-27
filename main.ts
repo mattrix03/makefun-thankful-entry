@@ -1,11 +1,13 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const essay = `At midnight she put her hands in the dough. By six she had the first small loaf under a cloth on the counter, for whoever came in hungry.
+const essay = `Sea calm. Lamp lit. No ships in trouble.
 
-From the back of the bakery you could hear the first bus hiss as it knelt. On his break the driver took the loaf. She’d glance at the empty price clip. He’d meet her eye and slide the exact change under the cloth. At the wheel he pulled out the hot middle with two fingers.
+The keeper’s logbooks filled a shelf. One winter he looked up his birthday to see what he’d done. Sea calm. Lamp lit. No ships in trouble.
 
-One winter morning she meant to give him back yesterday’s coins. The bus didn’t come. The oven vent hissed. She held the coins through her apron.`;
+At dawn a timer would take over. On his last watch a ship passed beyond the beam. He saw no hull, read no name. A lamp low over the water flashed twice. He held the glass halfway to his mouth. It cooled against his thumb.
+
+Sea calm. Lamp lit. No ships in trouble. Two flashes.`;
 
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outputDir, { recursive: true });
