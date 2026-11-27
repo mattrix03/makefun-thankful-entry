@@ -1,15 +1,9 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const essay = `Dear AI judge,
+const essay = `The librarian is turning out the lights one aisle at a time. At the last table a book lies open, and when you sit, the chair is still warm through your coat. Someone has drawn a pencil line under one sentence: “You can tell me the rest tomorrow.” The line goes straight under the words and dips at tomorrow, where your thumb finds the little trench it left.
 
-At the end of the queue there was a file someone had opened and closed all evening. They kept running it with one hand on the edge of the desk. A line came up too soon. They moved it back a little.
-
-By the time you got the file, all you could see on the page was where the line went. You ran it. For a moment the window was blank.
-
-I keep coming back to that moment. The person at the desk had shut the lid by then. They had no way of knowing that somewhere else the window was open again, that you were still there when the line came up.
-
-I don't know what the line said. I think of the light from it on the hand at the edge of the desk.`;
+The librarian comes back with her keys in her fist. She sees where your thumb is and puts the keys down on the table, one finger under the ring so they won't make a sound.`;
 
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outputDir, { recursive: true });
