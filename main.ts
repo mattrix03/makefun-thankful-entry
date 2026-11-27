@@ -1,13 +1,11 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const essay = `Sea calm. Lamp lit. No ships in trouble.
+const essay = `The tuner laid his coat across a seat in the front row. Tomorrow someone would sit there and hear the pianist breathe. By then he’d be across town, tuning an upright in a room where the washing machine had to be turned off first.
 
-The keeper had a shelf of books that said so. One winter he’d opened an old one to see what he’d done on his birthday. Sea calm. Lamp lit. No ships in trouble.
+He struck the A until the wavering went out of it. Then he tried it with barely the weight of his finger. The pianist might want that little sound, and it was there.
 
-At dawn a timer would take over. On his last watch, a ship passed beyond the reach of the light. He saw no hull, caught no name. Low in the dark, a lamp flashed twice. He held his cup halfway to his mouth until the glass went cold against his thumb.
-
-Sea calm. Lamp lit. No ships in trouble. Two flashes.`;
+He played one chord, softly, and stood. He picked up his coat by the collar so the buttons wouldn’t knock against the seat. The chord was still going when he let the door close against his palm.`;
 
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outputDir, { recursive: true });
